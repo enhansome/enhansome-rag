@@ -49,7 +49,7 @@
                 "open_issues": 120,
                 "owner": "microsoft",
                 "repo": "LMOps",
-                "stars": 4482,
+                "stars": 4481,
                 "topics": [
                   "agi",
                   "gpt",
@@ -78,11 +78,11 @@
                 "id": 176982014,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T22:29:13Z",
-                "open_issues": 2207,
+                "last_commit": "2026-11-28T21:58:09Z",
+                "open_issues": 2206,
                 "owner": "NVIDIA",
                 "repo": "Megatron-LM",
-                "stars": 18568,
+                "stars": 18577,
                 "topics": [
                   "large-language-models",
                   "model-para",
@@ -103,11 +103,11 @@
                 "id": 176982014,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T22:29:13Z",
-                "open_issues": 2207,
+                "last_commit": "2026-11-28T21:58:09Z",
+                "open_issues": 2206,
                 "owner": "NVIDIA",
                 "repo": "Megatron-LM",
-                "stars": 18568,
+                "stars": 18577,
                 "topics": [
                   "large-language-models",
                   "model-para",
@@ -132,7 +132,7 @@
                 "open_issues": 943,
                 "owner": "FlagOpen",
                 "repo": "FlagEmbedding",
-                "stars": 12365,
+                "stars": 12366,
                 "topics": [
                   "embeddings",
                   "information-retrieval",
@@ -575,7 +575,7 @@
             "language": null,
             "license": null,
             "last_commit": "2026-11-26T19:19:39Z",
-            "open_issues": 11,
+            "open_issues": 10,
             "owner": "jxzhangjhu",
             "repo": "Awesome-LLM-RAG",
             "stars": 1373,
@@ -663,7 +663,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T23:13:09.999Z",
+    "last_updated": "2026-11-28T22:01:11.048Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of retrieval-augmented generation (RAG) in large language models",
