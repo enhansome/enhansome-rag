@@ -78,11 +78,11 @@
                 "id": 176982014,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T21:58:09Z",
-                "open_issues": 2206,
+                "last_commit": "2026-11-29T18:32:29Z",
+                "open_issues": 2210,
                 "owner": "NVIDIA",
                 "repo": "Megatron-LM",
-                "stars": 18577,
+                "stars": 18587,
                 "topics": [
                   "large-language-models",
                   "model-para",
@@ -103,11 +103,11 @@
                 "id": 176982014,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T21:58:09Z",
-                "open_issues": 2206,
+                "last_commit": "2026-11-29T18:32:29Z",
+                "open_issues": 2210,
                 "owner": "NVIDIA",
                 "repo": "Megatron-LM",
-                "stars": 18577,
+                "stars": 18587,
                 "topics": [
                   "large-language-models",
                   "model-para",
@@ -129,10 +129,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-10-27T09:50:16Z",
-                "open_issues": 943,
+                "open_issues": 946,
                 "owner": "FlagOpen",
                 "repo": "FlagEmbedding",
-                "stars": 12366,
+                "stars": 12369,
                 "topics": [
                   "embeddings",
                   "information-retrieval",
@@ -160,7 +160,7 @@
                 "open_issues": 86,
                 "owner": "AlibabaResearch",
                 "repo": "DAMO-ConvAI",
-                "stars": 1628,
+                "stars": 1626,
                 "topics": [
                   "conversational-ai",
                   "deep-learning",
@@ -433,7 +433,7 @@
                 "open_issues": 126,
                 "owner": "google-research",
                 "repo": "language",
-                "stars": 1828,
+                "stars": 1827,
                 "topics": [
                   "machine-learning",
                   "natural-language-processing",
@@ -500,7 +500,7 @@
                 "open_issues": 126,
                 "owner": "google-research",
                 "repo": "language",
-                "stars": 1828,
+                "stars": 1827,
                 "topics": [
                   "machine-learning",
                   "natural-language-processing",
@@ -663,7 +663,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:01:11.048Z",
+    "last_updated": "2026-11-29T22:00:37.122Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of retrieval-augmented generation (RAG) in large language models",
