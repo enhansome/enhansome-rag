@@ -49,7 +49,7 @@
                 "open_issues": 120,
                 "owner": "microsoft",
                 "repo": "LMOps",
-                "stars": 4481,
+                "stars": 4480,
                 "topics": [
                   "agi",
                   "gpt",
@@ -78,11 +78,11 @@
                 "id": 176982014,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T18:32:29Z",
-                "open_issues": 2210,
+                "last_commit": "2026-12-01T05:29:41Z",
+                "open_issues": 2229,
                 "owner": "NVIDIA",
                 "repo": "Megatron-LM",
-                "stars": 18587,
+                "stars": 18595,
                 "topics": [
                   "large-language-models",
                   "model-para",
@@ -103,11 +103,11 @@
                 "id": 176982014,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T18:32:29Z",
-                "open_issues": 2210,
+                "last_commit": "2026-12-01T05:29:41Z",
+                "open_issues": 2229,
                 "owner": "NVIDIA",
                 "repo": "Megatron-LM",
-                "stars": 18587,
+                "stars": 18595,
                 "topics": [
                   "large-language-models",
                   "model-para",
@@ -129,10 +129,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-10-27T09:50:16Z",
-                "open_issues": 946,
+                "open_issues": 947,
                 "owner": "FlagOpen",
                 "repo": "FlagEmbedding",
-                "stars": 12369,
+                "stars": 12376,
                 "topics": [
                   "embeddings",
                   "information-retrieval",
@@ -575,10 +575,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-11-26T19:19:39Z",
-            "open_issues": 10,
+            "open_issues": 11,
             "owner": "jxzhangjhu",
             "repo": "Awesome-LLM-RAG",
-            "stars": 1373,
+            "stars": 1374,
             "topics": [
               "embeddings",
               "large-language-models",
@@ -663,7 +663,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T22:00:37.122Z",
+    "last_updated": "2026-12-01T05:30:59.887Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of retrieval-augmented generation (RAG) in large language models",
