@@ -21,7 +21,7 @@
                 "open_issues": 19,
                 "owner": "Tongji-KGLLM",
                 "repo": "RAG-Survey",
-                "stars": 2138,
+                "stars": 2136,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:52:10.376Z"
@@ -49,7 +49,7 @@
                 "open_issues": 120,
                 "owner": "microsoft",
                 "repo": "LMOps",
-                "stars": 4481,
+                "stars": 4478,
                 "topics": [
                   "agi",
                   "gpt",
@@ -73,20 +73,26 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "Ongoing research training transformer models at scale",
-                "homepage": "https://docs.nvidia.com/megatron-core/developer-guide/latest/get-started/quickstart.html",
+                "description": "Framework for distributed pre-training and post-training of generative AI models.",
+                "homepage": "https://docs.nvidia.com/megatron/quickstart",
                 "id": 176982014,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-02T12:48:33Z",
-                "open_issues": 2282,
+                "last_commit": "2027-01-01T08:56:20Z",
+                "open_issues": 2661,
                 "owner": "NVIDIA",
                 "repo": "Megatron-LM",
-                "stars": 18609,
+                "stars": 18956,
                 "topics": [
+                  "distributed-training",
+                  "generative-ai",
                   "large-language-models",
-                  "model-para",
-                  "transformers"
+                  "mixture-of-experts",
+                  "model-parallelism",
+                  "multimodal",
+                  "reinforcement-learning",
+                  "transformers",
+                  "vision-language-model"
                 ]
               },
               "first_seen": "2026-08-28T23:52:10.376Z"
@@ -98,20 +104,26 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "Ongoing research training transformer models at scale",
-                "homepage": "https://docs.nvidia.com/megatron-core/developer-guide/latest/get-started/quickstart.html",
+                "description": "Framework for distributed pre-training and post-training of generative AI models.",
+                "homepage": "https://docs.nvidia.com/megatron/quickstart",
                 "id": 176982014,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-02T12:48:33Z",
-                "open_issues": 2282,
+                "last_commit": "2027-01-01T08:56:20Z",
+                "open_issues": 2661,
                 "owner": "NVIDIA",
                 "repo": "Megatron-LM",
-                "stars": 18609,
+                "stars": 18956,
                 "topics": [
+                  "distributed-training",
+                  "generative-ai",
                   "large-language-models",
-                  "model-para",
-                  "transformers"
+                  "mixture-of-experts",
+                  "model-parallelism",
+                  "multimodal",
+                  "reinforcement-learning",
+                  "transformers",
+                  "vision-language-model"
                 ]
               },
               "first_seen": "2026-08-28T23:52:10.376Z"
@@ -129,10 +141,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-10-27T09:50:16Z",
-                "open_issues": 949,
+                "open_issues": 995,
                 "owner": "FlagOpen",
                 "repo": "FlagEmbedding",
-                "stars": 12384,
+                "stars": 12461,
                 "topics": [
                   "embeddings",
                   "information-retrieval",
@@ -157,10 +169,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-10-19T07:53:20Z",
-                "open_issues": 86,
+                "open_issues": 87,
                 "owner": "AlibabaResearch",
                 "repo": "DAMO-ConvAI",
-                "stars": 1627,
+                "stars": 1630,
                 "topics": [
                   "conversational-ai",
                   "deep-learning",
@@ -186,7 +198,7 @@
                 "open_issues": 24,
                 "owner": "abertsch72",
                 "repo": "unlimiformer",
-                "stars": 1061,
+                "stars": 1060,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:52:10.376Z"
@@ -207,7 +219,7 @@
                 "open_issues": 17,
                 "owner": "jzbjyb",
                 "repo": "FLARE",
-                "stars": 668,
+                "stars": 669,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:52:10.376Z"
@@ -291,7 +303,7 @@
                 "open_issues": 12,
                 "owner": "facebookresearch",
                 "repo": "contriever",
-                "stars": 780,
+                "stars": 779,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:52:10.376Z"
@@ -308,11 +320,11 @@
                 "id": 566905663,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-07-02T03:27:01Z",
-                "open_issues": 7,
+                "last_commit": "2026-12-22T06:42:01Z",
+                "open_issues": 9,
                 "owner": "facebookresearch",
                 "repo": "atlas",
-                "stars": 568,
+                "stars": 569,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:52:10.376Z"
@@ -430,10 +442,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-06-10T18:34:36Z",
-                "open_issues": 126,
+                "open_issues": 127,
                 "owner": "google-research",
                 "repo": "language",
-                "stars": 1828,
+                "stars": 1831,
                 "topics": [
                   "machine-learning",
                   "natural-language-processing",
@@ -458,7 +470,7 @@
                 "open_issues": 0,
                 "owner": "jxhe",
                 "repo": "efficient-knnlm",
-                "stars": 75,
+                "stars": 74,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:52:10.376Z"
@@ -479,7 +491,7 @@
                 "open_issues": 36,
                 "owner": "facebookresearch",
                 "repo": "DPR",
-                "stars": 1871,
+                "stars": 1869,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:52:10.376Z"
@@ -497,10 +509,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-06-10T18:34:36Z",
-                "open_issues": 126,
+                "open_issues": 127,
                 "owner": "google-research",
                 "repo": "language",
-                "stars": 1828,
+                "stars": 1831,
                 "topics": [
                   "machine-learning",
                   "natural-language-processing",
@@ -557,7 +569,7 @@
             "open_issues": 19,
             "owner": "Tongji-KGLLM",
             "repo": "RAG-Survey",
-            "stars": 2138,
+            "stars": 2136,
             "topics": []
           },
           "first_seen": "2026-08-28T23:52:10.376Z"
@@ -574,11 +586,11 @@
             "id": 710443541,
             "language": null,
             "license": null,
-            "last_commit": "2026-11-26T19:19:39Z",
-            "open_issues": 11,
+            "last_commit": "2026-12-26T05:44:40Z",
+            "open_issues": 15,
             "owner": "jxzhangjhu",
             "repo": "Awesome-LLM-RAG",
-            "stars": 1375,
+            "stars": 1378,
             "topics": [
               "embeddings",
               "large-language-models",
@@ -604,7 +616,7 @@
             "language": null,
             "license": null,
             "last_commit": "2026-09-05T15:22:47Z",
-            "open_issues": 11,
+            "open_issues": 10,
             "owner": "frutik",
             "repo": "Awesome-RAG",
             "stars": 382,
@@ -632,7 +644,7 @@
             "open_issues": 1,
             "owner": "WangRongsheng",
             "repo": "Awesome-LLM-with-RAG",
-            "stars": 85,
+            "stars": 84,
             "topics": []
           },
           "first_seen": "2026-08-28T23:52:10.376Z"
@@ -663,7 +675,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T12:51:40.879Z",
+    "last_updated": "2027-01-01T21:34:20.128Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of retrieval-augmented generation (RAG) in large language models",
@@ -672,7 +684,7 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2025-12-01T08:45:44Z",
-      "open_issues": 26,
+      "open_issues": 33,
       "owner": "coree",
       "repo": "awesome-rag",
       "stars": 455,
